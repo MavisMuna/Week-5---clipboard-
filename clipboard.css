@@ -1,0 +1,174 @@
+body {
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 375;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 1440px;
+        padding: 32px;
+    }
+}
+
+header {
+    padding-top: 80px;
+    padding-bottom: 60px;
+    background-color: white;
+    background-image: linear-gradient(to bottom, transparent 0%, transparent 70%, white 30%), url("images/bg-header-desktop.png");
+    background-blend-mode: multiply;
+    text-align: center;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 0;
+    background-color: white; 
+    margin-bottom: 80px;   
+}
+
+.firstbutton {
+    background-color:  hsl(171, 66%, 44%);
+    color: white;
+    margin-right: 10px;
+    border-radius: 60px;
+    border: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.secondbutton {
+    background-color:  hsl(233, 100%, 69%);
+    color: white;
+    border-radius: 60px;
+    border: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.firstbutton:active {
+    background-color: hsl(210, 10%, 33%);
+}
+.secondbutton:active {
+    background-color: hsl(201, 11%, 66%);
+}
+
+.subhero {
+    text-align: center;
+    margin: 0 auto;
+    width: 545px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 1200px;
+    margin-top: 70px;
+}
+
+.box1 {
+    flex: 0 0 auto;
+    width: 50%;
+    gap: 40px;
+    margin-right: 100px;
+    margin-left: -20px;
+}
+
+.subcontainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 50%;
+    margin-left: 100px;
+}
+
+.part1 {
+    text-align: center;
+    margin-top: 70px;
+}
+
+#devices {
+    width: 600px;
+
+    position: relative;
+    top: 50px;
+    left: 300px; 
+}
+
+.part2 {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.group {
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    margin-left: 200px;
+    margin-top: 80px;
+}
+
+.part3 {
+    display: flex;
+    margin-left: 100px;
+    margin-top: 70px;
+}
+
+.part4 {
+    text-align: center;
+}
+
+.texts {
+    margin-bottom: 50px;
+}
+
+footer {
+    display: flex;
+    margin-top: 150px;
+    background-color: rgb(238, 233, 233);
+}
+
+.footerlogo {
+    width: 40px;
+}
+
+.foot1 {
+    margin-left: 150px;
+    align-self: center;
+}
+
+.foot2 {
+    display: grid;
+    grid-template-columns: 150px 150px 150px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 150px;
+}
+
+.foot3 {
+    display: flex;
+    justify-items: flex-end;
+    margin-left: 300px;
+    gap: 15px;
+    align-self: center;
+}
+
+.pin {
+    font-size: small;
+}
+
+.socials {
+    width: 20px;
+    height: 20px;
+}
